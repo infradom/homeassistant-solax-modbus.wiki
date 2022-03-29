@@ -37,7 +37,7 @@ Do not tick the Serial RS485 flag; the serial port is ignored in this setup.
 
 ## Option 2: low cost generic USB to RS485 adapter
 
-   ![image](https://user-images.githubusercontent.com/11804014/160598697-62afd18a-af8e-4794-95b4-d1a1e2a80124.png)
+ > > > ![image](https://user-images.githubusercontent.com/11804014/160598697-62afd18a-af8e-4794-95b4-d1a1e2a80124.png)
 
   - directly USB-connected to your HA system
   - this low cost model can be found in various webshops, search for USB RS485
