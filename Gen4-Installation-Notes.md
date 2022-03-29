@@ -21,7 +21,7 @@ In case you can read parameters, but cannot modify them, your inverter is probab
 We have tested following devices:
 ## Option 1: Waveshare RS485 to ETH (B): (DIN rail mounted model)
 
-  ![image](https://user-images.githubusercontent.com/11804014/160600595-1c9cc616-fd97-4810-90a9-0428f5499d25.png)
+ >   ![image](https://user-images.githubusercontent.com/11804014/160600595-1c9cc616-fd97-4810-90a9-0428f5499d25.png)
 
   - connects through Ethernet to your home network router/switch
   - use the "vircom" tool (Windows) to set the IP address matching your lan (or to let the device use DHCP, it does not use DHCP by default)
@@ -31,6 +31,8 @@ We have tested following devices:
 
 > When configuring the Solax Modbus integration, specify the network IP address of the Waveshare device, not the address of the solax.
 Do not tick the Serial RS485 flag; the serial port is ignored in this setup.
+
+***
 
 
 ## Option 2: low cost generic USB to RS485 adapter
