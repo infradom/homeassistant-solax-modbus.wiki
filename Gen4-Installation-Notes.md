@@ -22,6 +22,8 @@ We have tested following devices:
 ## Option 1: Waveshare RS485 to ETH (B): (DIN rail mounted model)
 
  > > >  ![image](https://user-images.githubusercontent.com/11804014/160600595-1c9cc616-fd97-4810-90a9-0428f5499d25.png)
+> ![image](https://user-images.githubusercontent.com/11804014/160612700-35e494ee-174b-4137-83eb-7b26f9e67296.png)
+
 
   - connects through Ethernet to your home network router/switch
   - use the "vircom" tool (Windows) to set the IP address matching your lan (or to let the device use DHCP, it does not use DHCP by default)
@@ -38,6 +40,7 @@ Do not tick the Serial RS485 flag; the serial port is ignored in this setup.
 ## Option 2: low cost generic USB to RS485 adapter
 
  > > > ![image](https://user-images.githubusercontent.com/11804014/160598697-62afd18a-af8e-4794-95b4-d1a1e2a80124.png)
+> ![image](https://user-images.githubusercontent.com/11804014/160612876-108e4b8b-95f0-4e2f-a9b5-7f8388ec9822.png)
 
   - directly USB-connected to your HA system
   - this low cost model can be found in various webshops, search for USB RS485
