@@ -28,7 +28,7 @@ We have tested following devices:
   - all other paramaters can be left default
 
 > When configuring the Solax Modbus integration, specify the network IP address of the Waveshare device, not the address of the solax.
-Do not tick the Serial RS485 flag; the serial port is ignored in this setup
+Do not tick the Serial RS485 flag; the serial port is ignored in this setup.
 
 ## - low cost generic USB to RS485 adapter
 
@@ -36,4 +36,4 @@ Do not tick the Serial RS485 flag; the serial port is ignored in this setup
 
   - directly USB-connected to your HA system
   - chipset CH340C (similar products with FTDI FT232 chipset should also work but are more expensive)
-> When configuring the Solax Modbus Integration, tick the serial port flag, and specify the actual serial port name  (as seen in the output of 'ls /dev/ttyUSB*'). In case you have more than one usb device, it makes sense to use the name seen in the output of 'ls /dev/serial/by-id'
+> When configuring the Solax Modbus Integration, tick the serial port flag, and specify the actual serial port name  (as seen in the output of 'ls /dev/ttyUSB*'). In case you have more than one usb device, it makes sense to use the name seen in the output of 'ls /dev/serial/by-id'. In this setup, the IP address and TCP port do not matter, use 'localhost' as IP address and leave the TCP port default 502.
