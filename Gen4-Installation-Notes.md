@@ -22,7 +22,8 @@ We have tested following devices:
   - configure it to use "Modbus TCP to RTU", make sure the work mode is "TCP Server" and the server listens to port 502
   - in "more advanced settings", set Modbus Gateway Type to "Simple Modbus to TCP/IP mode"
   - all other paramaters can be left default
-- low cost generic USB to RS485 adapter
+- low cost generic USB to RS485 adapter, directly usb-connected to your HA system
+
    ![image](https://user-images.githubusercontent.com/11804014/160598697-62afd18a-af8e-4794-95b4-d1a1e2a80124.png)
 
-  - chipset CH340C
+  - chipset CH340C (similar products with FTDI FT232 chipset should also work but are more expensive)
