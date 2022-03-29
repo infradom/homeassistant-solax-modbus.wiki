@@ -17,7 +17,7 @@ By default, the Solax serial port operates at 19200 baud. We have only tested wi
 
 
 We have tested following devices:
-- Waveshare RS485 to ETH (B): (DIN rail mounted model)
+## - Waveshare RS485 to ETH (B): (DIN rail mounted model)
 
   ![image](https://user-images.githubusercontent.com/11804014/160600595-1c9cc616-fd97-4810-90a9-0428f5499d25.png)
 
@@ -25,7 +25,8 @@ We have tested following devices:
   - configure it to use "Modbus TCP to RTU", make sure the work mode is "TCP Server" and the server listens to port 502
   - in "more advanced settings", set Modbus Gateway Type to "Simple Modbus to TCP/IP mode"
   - all other paramaters can be left default
-- low cost generic USB to RS485 adapter, directly usb-connected to your HA system
+
+## - low cost generic USB to RS485 adapter, directly usb-connected to your HA system
 
    ![image](https://user-images.githubusercontent.com/11804014/160598697-62afd18a-af8e-4794-95b4-d1a1e2a80124.png)
 
