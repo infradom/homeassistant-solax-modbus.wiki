@@ -5,7 +5,7 @@ Modbus communication must be done through the serial RS485 COM port.
 
 This port is marked COM on the inverter, some user manuals by mistake claim that this is an Ethernet port.
 DO NOT CONNECT THIS COM PORT TO AN ETHERNET SWITCH - your Ethernet switchport will die if you do !!!
-The RS485 interface uses only the pin4 (blue wire) and pin5 (white-blue). 
+The RS485 interface uses only the pin4 (blue wire) and pin5 (white-blue). Polarity matters, so make sure pin4 (blue wire in typical cables) is connected to the A lead of your adapter and pin5 (white-blue wire) to the B lead of your adapter.
 
 
 To connect the inverter to your HA, you will need either:
