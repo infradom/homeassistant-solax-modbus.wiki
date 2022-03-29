@@ -18,6 +18,9 @@ By default, the Solax serial port operates at 19200 baud. We have only tested wi
 
 We have tested following devices:
 - Waveshare RS485 to ETH (B): (DIN rail mounted model)
+
+  ![image](https://user-images.githubusercontent.com/11804014/160600595-1c9cc616-fd97-4810-90a9-0428f5499d25.png)
+
   - use the "vircom" tool (Windows) to set the IP address matching your lan (or to let the device use DHCP, it does not use DHCP by default)
   - configure it to use "Modbus TCP to RTU", make sure the work mode is "TCP Server" and the server listens to port 502
   - in "more advanced settings", set Modbus Gateway Type to "Simple Modbus to TCP/IP mode"
