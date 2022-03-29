@@ -1,0 +1,14 @@
+The Gen4 inverters do not have a fixed Ethernet or Wifi interface. A pocketLAN or pocketWiFi adapter can be used to connect the inverter to the cloud.
+The inverter however does not provide the Modbus protocol on its pocket LAN or wifi interface. Modbus communication must be done through the serial RS485 COM port.
+This port is marked COM on the inverter, some user manuals by mistake claim that this is an Ethernet port
+DO NOT CONNECT THIS COM PORT TO AN ETHERNET SWITCH - your Ethernet switchport will die if you do !!!
+The RS485 interface uses only the pin4 (blue wire) and pin5 (white-blue). 
+To connect the inverter to your HA, you will need either:
+- A RS485 to Ethernet adapter (cost 25 €) - This is the perferred way
+- A RS485 to USB adapter (cost 2 €) - This is a simple way, but HA may report thousands of warnings "blocking call inside the event loop"
+By default, the Solax serial port operates at 19200 baud. We have only tested with this speed.
+We have tested following device:
+- Waveshare RS485 to ETH (B): (DIN rail mounted model)
+  - use the vircom tool to set the IP address matching your lan (or to let the device use DHCP, it does not use DHCP by default)
+  - configure it to use "Modbus TCP to RTU", make sure it listens to port 502
+  - in "more advanced settings", choose "simple"
