@@ -15,6 +15,8 @@ To connect the inverter to your HA, you will need either:
 
 By default, the Solax serial port operates at 19200 baud. We have only tested with this speed.
 
+In case you can read parameters, but cannot modify them, your inverter is probably still locked. See main README file for more information on how to unlock.
+
 
 We have tested following devices:
 ## Option 1: Waveshare RS485 to ETH (B): (DIN rail mounted model)
