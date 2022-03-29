@@ -21,13 +21,19 @@ We have tested following devices:
 
   ![image](https://user-images.githubusercontent.com/11804014/160600595-1c9cc616-fd97-4810-90a9-0428f5499d25.png)
 
+  - connects through Ethernet to your home network router/switch
   - use the "vircom" tool (Windows) to set the IP address matching your lan (or to let the device use DHCP, it does not use DHCP by default)
   - configure it to use "Modbus TCP to RTU", make sure the work mode is "TCP Server" and the server listens to port 502
   - in "more advanced settings", set Modbus Gateway Type to "Simple Modbus to TCP/IP mode"
   - all other paramaters can be left default
 
-## - low cost generic USB to RS485 adapter, directly usb-connected to your HA system
+> When configuring the Solax Modbus integration, specify the network IP address of the Waveshare device, not the address of the solax.
+Do not tick the Serial RS485 flag; the serial port is ignored in this setup
+
+## - low cost generic USB to RS485 adapter
 
    ![image](https://user-images.githubusercontent.com/11804014/160598697-62afd18a-af8e-4794-95b4-d1a1e2a80124.png)
 
+  - directly USB-connected to your HA system
   - chipset CH340C (similar products with FTDI FT232 chipset should also work but are more expensive)
+> When configuring the Solax Modbus Integration, tick the serial port flag, and specify the actual serial port name  (as seen in the output of 'ls /dev/ttyUSB*'). In case you have more than one usb device, it makes sense to use the name seen in the output of 'ls /dev/serial/by-id'
